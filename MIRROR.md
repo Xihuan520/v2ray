@@ -2,7 +2,7 @@
 
 - 上游仓库：https://github.com/free18/v2ray
 - 镜像仓库：https://github.com/Xihuan520/v2ray
-- 归档生成时间：2027-01-01 16:14:30 UTC
+- 归档生成时间：2027-01-01 16:14:36 UTC
 - 上游默认分支：`main`
 - 上游 HEAD：`b3f06abae8e1553835b18eb601e802d7d67b9951`
 - 镜像归档 Release：https://github.com/Xihuan520/v2ray/releases/tag/mirror-archive-20270102-000727
@@ -55,3 +55,7 @@ git bundle verify <bundle-file>
 ## 许可证
 
 上游许可证：**未识别**；源码与历史的版权归属原作者，详见上游 `LICENSE`。
+
+## 最终镜像提交
+
+`3b87fc4e3aa7c0a4a4e23f62f2e6721112a99dd6`

@@ -14,9 +14,9 @@
   "external_urls": 14334,
   "attachments_downloaded": 32,
   "attachment_failures": 0,
-  "generated_at": "2027-01-01T16:14:30.129832+00:00",
+  "generated_at": "2027-01-01T16:14:36.730262+00:00",
   "release_tag": "mirror-archive-20270102-000727",
   "release_url": "https://github.com/Xihuan520/v2ray/releases/tag/mirror-archive-20270102-000727",
   "failures": 4,
-  "final_target_sha": null
+  "final_target_sha": "3b87fc4e3aa7c0a4a4e23f62f2e6721112a99dd6"
 }
