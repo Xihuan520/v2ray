@@ -1,10 +1,10 @@
 # v2ray 镜像修复与补全报告
 
-- 生成时间：2027-01-01T16:17:41.067862+00:00
+- 生成时间：2027-01-01T16:19:10.845342+00:00
 - 上游：https://github.com/free18/v2ray
 - 镜像：https://github.com/Xihuan520/v2ray
 - 首个归档 Release：https://github.com/Xihuan520/v2ray/releases/tag/mirror-archive-20270102-000727
-- 本次状态：**completed_with_warnings**
+- 本次状态：**complete**
 
 ## 修复内容
 
@@ -18,12 +18,9 @@
 
 | PR | API | 来源 | Patch SHA256 | Diff SHA256 |
 |---:|---:|---|---|---|
-| 3 | 0 | None | `e3b0c44298fc1c14` | `e3b0c44298fc1c14` |
-| 12 | 404 | github-merge-ref-first-parent | `bf4a385af8e724bf` | `e1f5aefb031c037b` |
-| 13 | 404 | github-merge-ref-first-parent | `fc6390801c289d33` | `40a512643f4f14f2` |
-| 16 | 403 | None | `e3b0c44298fc1c14` | `e3b0c44298fc1c14` |
+| 3 | 403 | saved-pr-api-metadata | `ef8781d3670f9264` | `cf1c779f9a8f6f6f` |
+| 12 | 403 | github-merge-ref-first-parent | `bf4a385af8e724bf` | `e1f5aefb031c037b` |
+| 13 | 403 | github-merge-ref-first-parent | `fc6390801c289d33` | `40a512643f4f14f2` |
+| 16 | 403 | saved-pr-api-metadata | `981acbf1d0647b6b` | `eba980a20d373d33` |
 
-## 未解决项
-
-- PR #3: missing base/head commit
-- PR #16: missing base/head commit
+所有可从 Git 引用恢复的 PR 补丁均已生成。

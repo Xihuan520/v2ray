@@ -188,6 +188,17 @@ def main() -> int:
         refs = pr_refs[number]
         head_sha = refs.get("head")
         merge_sha = refs.get("merge")
+        thread_path = pulls_dir / f"{number:04d}-pr.json"
+        cached_thread: dict[str, Any] = {}
+        if thread_path.exists():
+            raw_thread = thread_path.read_bytes()
+            backup_if_different(thread_path, raw_thread, original_dir, stamp)
+            try:
+                cached_thread = json.loads(raw_thread.decode("utf-8"))
+            except json.JSONDecodeError:
+                cached_thread = {"_parse_error": True}
+        cached_pr = cached_thread.get("pull") or {}
+
         api_status, api_body = gh_api(f"repos/{upstream}/pulls/{number}")
         api_file = api_dir / f"{number:04d}-{api_status or 'unknown'}.txt"
         if not api_file.exists():
@@ -210,6 +221,12 @@ def main() -> int:
             base_sha = pr_json["base"]["sha"]
             head_sha = pr_json.get("head", {}).get("sha") or head_sha
             source = "github-pull-api"
+        elif cached_pr.get("base", {}).get("sha"):
+            # GitHub API can be rate-limited. The first run already saved the
+            # complete PR object, including exact base/head commits.
+            base_sha = cached_pr["base"]["sha"]
+            head_sha = (cached_pr.get("head") or {}).get("sha") or head_sha
+            source = "saved-pr-api-metadata"
         elif merge_sha:
             # For a GitHub merge ref, first parent is the base and second is
             # the PR head. This also recovers deleted/inaccessible PRs.
@@ -252,20 +269,7 @@ def main() -> int:
         patch_path.write_bytes(patch_bytes)
         diff_path.write_bytes(diff_bytes)
 
-        thread_path = pulls_dir / f"{number:04d}-pr.json"
-        old_thread: dict[str, Any] = {}
-        if thread_path.exists():
-            try:
-                old_thread = json.loads(thread_path.read_text(encoding="utf-8"))
-                backup_if_different(
-                    thread_path,
-                    thread_path.read_bytes(),
-                    original_dir,
-                    stamp,
-                )
-            except json.JSONDecodeError:
-                old_thread = {"_parse_error": True}
-
+        old_thread = cached_thread
         generated_at = datetime.now(timezone.utc).isoformat()
 
         def artifact_record(path: Path, data: bytes, kind: str) -> dict[str, Any]:
@@ -350,10 +354,11 @@ def main() -> int:
             "diff_size": len(diff_bytes),
             "patch_sha256": patch_rec["sha256"],
             "diff_sha256": diff_rec["sha256"],
-            "error": patch_error or api_error,
+            "error": patch_error,
+            "api_error": api_error,
         }
         results.append(item)
-        if patch_error or (api_status not in (200, 404) and not merge_sha):
+        if patch_error or not base_sha or not head_sha:
             unresolved.append(item)
 
     # Refresh the human index with repair status without deleting old rows.
@@ -407,6 +412,8 @@ def main() -> int:
             "Initial release and all old assets were retained.",
             "PR #12/#13 were absent from the current PR API, but their head/merge "
             "Git refs and generated patches were preserved.",
+            "If the live PR API is rate-limited, exact base/head commits and "
+            "comments from the first complete metadata fetch are used as fallback.",
             "The empty Wiki clone has no commits and is recorded as unavailable.",
         ],
     }
@@ -468,6 +475,9 @@ def main() -> int:
         ], work)
         push = git(["push", "origin", "HEAD:refs/heads/main"], work)
         new_target_sha = git(["rev-parse", "HEAD"], work).stdout.decode().strip()
+        repair_summary["target_sha"] = new_target_sha
+        save_json(repair_dir / "repair-summary.json", repair_summary)
+        save_json(report_dir / "REPAIR.json", repair_summary)
         print(push.stderr.decode("utf-8", "replace"))
     else:
         print("no repair commit changes")

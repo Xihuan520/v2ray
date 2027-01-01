@@ -1,26 +1,27 @@
 {
-  "status": "completed_with_warnings",
-  "generated_at": "2027-01-01T16:17:41.067862+00:00",
+  "status": "complete",
+  "generated_at": "2027-01-01T16:19:10.845342+00:00",
   "upstream": "free18/v2ray",
   "target": "Xihuan520/v2ray",
   "run_dir": "/home/user/v2ray-mirror-20270102-000727",
   "prs": [
     {
       "number": 3,
-      "api_status": 0,
-      "source": null,
-      "base_sha": null,
+      "api_status": 403,
+      "source": "saved-pr-api-metadata",
+      "base_sha": "c46c2365c27e8b2b7ddbd5d7ff7b6602e44065da",
       "head_sha": "1e1c1481035f725a799579cfcce1adaf76e8af03",
       "merge_sha": null,
-      "patch_size": 0,
-      "diff_size": 0,
-      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "error": "missing base/head commit"
+      "patch_size": 5066,
+      "diff_size": 3799,
+      "patch_sha256": "ef8781d3670f9264b23e82d88560f69e0f330bca5141a6a3f79dc6f224d39651",
+      "diff_sha256": "cf1c779f9a8f6f6f7d8c7be59b3d8c4cc691adaba9609cee85ac7bb3c3ba0acd",
+      "error": null,
+      "api_error": null
     },
     {
       "number": 12,
-      "api_status": 404,
+      "api_status": 403,
       "source": "github-merge-ref-first-parent",
       "base_sha": "31ade271a1c6d5064a00409987e7be26a69fd8f0",
       "head_sha": "057801e02556ce8cf14b9508db49cc815d7d2e22",
@@ -29,11 +30,12 @@
       "diff_size": 584753,
       "patch_sha256": "bf4a385af8e724bf85b0309f1edd4aefb114e02b4082fbf6bf8fd8299efa0199",
       "diff_sha256": "e1f5aefb031c037be84c5822c23f0b4d6e3418951b39d02ff3c42c3a317f6f97",
-      "error": null
+      "error": null,
+      "api_error": null
     },
     {
       "number": 13,
-      "api_status": 404,
+      "api_status": 403,
       "source": "github-merge-ref-first-parent",
       "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
       "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
@@ -42,50 +44,25 @@
       "diff_size": 700972,
       "patch_sha256": "fc6390801c289d3334db21f00a6b94df0efba4d0a5e5bc6911ec727a6b6bcd08",
       "diff_sha256": "40a512643f4f14f24535e1bc59d6c3db444f28d412aa20a82443e39707718e33",
-      "error": null
+      "error": null,
+      "api_error": null
     },
     {
       "number": 16,
       "api_status": 403,
-      "source": null,
-      "base_sha": null,
+      "source": "saved-pr-api-metadata",
+      "base_sha": "e7802dd2bb1a3945c0196771af43dc428706cf61",
       "head_sha": "a90a4a0fac1297c56a025fd63767e779f9f74798",
       "merge_sha": null,
-      "patch_size": 0,
-      "diff_size": 0,
-      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "error": "missing base/head commit"
+      "patch_size": 291248,
+      "diff_size": 290856,
+      "patch_sha256": "981acbf1d0647b6bfcb21b9fff9be03f51e342928718571333662eccc9c41440",
+      "diff_sha256": "eba980a20d373d3339e70c7d68812aab1c94b4d6e2223a9fdb6db8c9d4339e18",
+      "error": null,
+      "api_error": null
     }
   ],
-  "unresolved": [
-    {
-      "number": 3,
-      "api_status": 0,
-      "source": null,
-      "base_sha": null,
-      "head_sha": "1e1c1481035f725a799579cfcce1adaf76e8af03",
-      "merge_sha": null,
-      "patch_size": 0,
-      "diff_size": 0,
-      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "error": "missing base/head commit"
-    },
-    {
-      "number": 16,
-      "api_status": 403,
-      "source": null,
-      "base_sha": null,
-      "head_sha": "a90a4a0fac1297c56a025fd63767e779f9f74798",
-      "merge_sha": null,
-      "patch_size": 0,
-      "diff_size": 0,
-      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "error": "missing base/head commit"
-    }
-  ],
+  "unresolved": [],
   "discussions": {},
   "attachments": {
     "total": 32,
@@ -118,6 +95,7 @@
   "notes": [
     "Initial release and all old assets were retained.",
     "PR #12/#13 were absent from the current PR API, but their head/merge Git refs and generated patches were preserved.",
+    "If the live PR API is rate-limited, exact base/head commits and comments from the first complete metadata fetch are used as fallback.",
     "The empty Wiki clone has no commits and is recorded as unavailable."
   ]
 }
