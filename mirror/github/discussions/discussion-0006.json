@@ -1,0 +1,57 @@
+{
+  "discussion": {
+    "id": "D_kwDOGqrdZ84ATjzO",
+    "number": 6,
+    "title": "Macbook怎么下载",
+    "closed": false,
+    "locked": false,
+    "createdAt": "2023-04-25T03:07:53Z",
+    "updatedAt": "2023-05-09T14:46:17Z",
+    "url": "https://github.com/free18/v2ray/discussions/6",
+    "category": {
+      "id": "DIC_kwDOGqrdZ84CAqFy",
+      "name": "Q&A",
+      "description": "Ask the community for help"
+    },
+    "author": {
+      "login": "zty2486",
+      "url": "https://github.com/zty2486"
+    },
+    "body": "没有MacBook下载入口吗？？？？？？",
+    "bodyHTML": "<p dir=\"auto\">没有MacBook下载入口吗？？？？？？</p>"
+  },
+  "comments": [
+    {
+      "__typename": "DiscussionComment",
+      "id": "DC_kwDOGqrdZ84AWUSo",
+      "databaseId": 5850280,
+      "author": {
+        "login": "free18",
+        "url": "https://github.com/free18"
+      },
+      "body": "https://sscurl.com/#/register?code=xIFXozcD\r\n看这里，注册账号进去，里面有各种系统教程",
+      "bodyHTML": "<p dir=\"auto\"><a href=\"https://sscurl.com/#/register?code=xIFXozcD\" rel=\"nofollow\">https://sscurl.com/#/register?code=xIFXozcD</a><br>\n看这里，注册账号进去，里面有各种系统教程</p>",
+      "createdAt": "2023-05-09T14:45:05Z",
+      "updatedAt": "2023-05-09T14:45:06Z",
+      "url": "https://github.com/free18/v2ray/discussions/6#discussioncomment-5850280"
+    }
+  ],
+  "replies_by_comment_id": {
+    "DC_kwDOGqrdZ84AWUSo": [
+      {
+        "__typename": "DiscussionComment",
+        "id": "DC_kwDOGqrdZ84AWUS3",
+        "databaseId": 5850295,
+        "author": {
+          "login": "free18",
+          "url": "https://github.com/free18"
+        },
+        "body": "https://sscurl.com/#/register?code=xIFXozcD\r\n看这里，注册账号进去，里面有各种系统教程",
+        "bodyHTML": "<p dir=\"auto\"><a href=\"https://sscurl.com/#/register?code=xIFXozcD\" rel=\"nofollow\">https://sscurl.com/#/register?code=xIFXozcD</a><br>\n看这里，注册账号进去，里面有各种系统教程</p>",
+        "createdAt": "2023-05-09T14:46:17Z",
+        "updatedAt": "2023-05-09T14:46:17Z",
+        "url": "https://github.com/free18/v2ray/discussions/6#discussioncomment-5850295"
+      }
+    ]
+  }
+}

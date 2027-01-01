@@ -14,7 +14,7 @@ Content-Transfer-Encoding: 8bit
 
 diff --git "a/\345\270\256\345\212\251\350\257\264\346\230\216.md" "b/\345\270\256\345\212\251\350\257\264\346\230\216.md"
 deleted file mode 100644
-index 1fec4f1..0000000
+index 1fec4f15..00000000
 --- "a/\345\270\256\345\212\251\350\257\264\346\230\216.md"
 +++ /dev/null
 @@ -1,7 +0,0 @@
@@ -25,9 +25,6 @@ index 1fec4f1..0000000
 -3、节点优先在youtube优先发布，欢迎加入我的youtube频道
 -
 -4、每日更新，链接不变
--- 
-2.34.1
-
 
 From 963fd8fc1d3fc118214d808cd397b0a7399ca93d Mon Sep 17 00:00:00 2001
 From: 240258356 <85760079+240258356@users.noreply.github.com>
@@ -41,7 +38,7 @@ Subject: [PATCH 2/3] Delete README.md
 
 diff --git a/README.md b/README.md
 deleted file mode 100644
-index d7201a3..0000000
+index d7201a3a..00000000
 --- a/README.md
 +++ /dev/null
 @@ -1,48 +0,0 @@
@@ -93,9 +90,6 @@ index d7201a3..0000000
 -文件下载：文件：https://cdn.jsdelivr.net/gh/v2raydy/wj@main/01-24cu.zip
 -
 -文件下载（备用）：https://drive.google.com/file/d/1PKSZjX0nWHiscCITZ_Qsw9KUFsPkBGQm/view?usp=sharing
--- 
-2.34.1
-
 
 From 1e1c1481035f725a799579cfcce1adaf76e8af03 Mon Sep 17 00:00:00 2001
 From: 240258356 <85760079+240258356@users.noreply.github.com>
@@ -109,7 +103,7 @@ Subject: [PATCH 3/3] Create syc.yml
 
 diff --git a/.github/workflows/syc.yml b/.github/workflows/syc.yml
 new file mode 100644
-index 0000000..e21c571
+index 00000000..e21c571b
 --- /dev/null
 +++ b/.github/workflows/syc.yml
 @@ -0,0 +1,24 @@
@@ -137,6 +131,3 @@ index 0000000..e21c571
 +          source_branch: "main"
 +          destination_branch: "syc"
 +          github_token: ${{ secrets.PAT }}
--- 
-2.34.1
-

@@ -1,0 +1,25 @@
+{
+  "discussion": {
+    "id": "D_kwDOGqrdZ84AjQkf",
+    "number": 11,
+    "title": "DioException [connection error]: The connection errored: 连接被拒绝 This indicates an error which most likely cannot be solved by the library. Error: SocketException: 连接被拒绝 (OS Error: 连接被拒绝, errno = 111), address = localhost, port = 44366",
+    "closed": false,
+    "locked": false,
+    "createdAt": "2025-12-13T01:43:21Z",
+    "updatedAt": "2025-12-13T01:43:21Z",
+    "url": "https://github.com/free18/v2ray/discussions/11",
+    "category": {
+      "id": "DIC_kwDOGqrdZ84CAqFx",
+      "name": "General",
+      "description": "Chat about anything and everything here"
+    },
+    "author": {
+      "login": "sandwich0315",
+      "url": "https://github.com/sandwich0315"
+    },
+    "body": "DioException [connection error]: The connection errored: 连接被拒绝 This indicates an error which most likely cannot be solved by the library.\r\nError: SocketException: 连接被拒绝 (OS Error: 连接被拒绝, errno = 111), address = localhost, port = 44366",
+    "bodyHTML": "<p dir=\"auto\">DioException [connection error]: The connection errored: 连接被拒绝 This indicates an error which most likely cannot be solved by the library.<br>\nError: SocketException: 连接被拒绝 (OS Error: 连接被拒绝, errno = 111), address = localhost, port = 44366</p>"
+  },
+  "comments": [],
+  "replies_by_comment_id": {}
+}

@@ -1,0 +1,25 @@
+{
+  "discussion": {
+    "id": "D_kwDOGqrdZ84ATdT2",
+    "number": 5,
+    "title": "girls",
+    "closed": true,
+    "locked": false,
+    "createdAt": "2023-04-18T08:38:51Z",
+    "updatedAt": "2023-04-18T08:40:51Z",
+    "url": "https://github.com/free18/v2ray/discussions/5",
+    "category": {
+      "id": "DIC_kwDOGqrdZ84CAqFx",
+      "name": "General",
+      "description": "Chat about anything and everything here"
+    },
+    "author": {
+      "login": "clidhoose",
+      "url": "https://github.com/clidhoose"
+    },
+    "body": "- [ ] ~~~~",
+    "bodyHTML": "<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Incomplete task\"> ~~~~</li>\n</ul>"
+  },
+  "comments": [],
+  "replies_by_comment_id": {}
+}

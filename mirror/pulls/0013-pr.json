@@ -28,7 +28,7 @@
     "sha256": "fc6390801c289d3334db21f00a6b94df0efba4d0a5e5bc6911ec727a6b6bcd08",
     "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
     "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
-    "generated_at": "2027-01-01T16:19:09.836903+00:00",
+    "generated_at": "2027-01-01T16:52:48.466270+00:00",
     "error": null,
     "prior_attempt": {
       "ok": true,
@@ -41,8 +41,22 @@
       "sha256": "fc6390801c289d3334db21f00a6b94df0efba4d0a5e5bc6911ec727a6b6bcd08",
       "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
       "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
-      "generated_at": "2027-01-01T16:17:39.957708+00:00",
-      "error": null
+      "generated_at": "2027-01-01T16:19:09.836903+00:00",
+      "error": null,
+      "prior_attempt": {
+        "ok": true,
+        "status": "generated_from_git",
+        "source": "github-merge-ref-first-parent",
+        "kind": "patch",
+        "url": "https://github.com/free18/v2ray/pull/13.patch",
+        "local_path": "pulls/0013-pr.patch",
+        "size": 8038,
+        "sha256": "fc6390801c289d3334db21f00a6b94df0efba4d0a5e5bc6911ec727a6b6bcd08",
+        "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
+        "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
+        "generated_at": "2027-01-01T16:17:39.957708+00:00",
+        "error": null
+      }
     }
   },
   "raw_diff": {
@@ -56,7 +70,7 @@
     "sha256": "40a512643f4f14f24535e1bc59d6c3db444f28d412aa20a82443e39707718e33",
     "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
     "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
-    "generated_at": "2027-01-01T16:19:09.836903+00:00",
+    "generated_at": "2027-01-01T16:52:48.466270+00:00",
     "error": null,
     "prior_attempt": {
       "ok": true,
@@ -69,8 +83,22 @@
       "sha256": "40a512643f4f14f24535e1bc59d6c3db444f28d412aa20a82443e39707718e33",
       "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
       "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
-      "generated_at": "2027-01-01T16:17:39.957708+00:00",
-      "error": null
+      "generated_at": "2027-01-01T16:19:09.836903+00:00",
+      "error": null,
+      "prior_attempt": {
+        "ok": true,
+        "status": "generated_from_git",
+        "source": "github-merge-ref-first-parent",
+        "kind": "diff",
+        "url": "https://github.com/free18/v2ray/pull/13.diff",
+        "local_path": "pulls/0013-pr.diff",
+        "size": 700972,
+        "sha256": "40a512643f4f14f24535e1bc59d6c3db444f28d412aa20a82443e39707718e33",
+        "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
+        "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
+        "generated_at": "2027-01-01T16:17:39.957708+00:00",
+        "error": null
+      }
     }
   },
   "repair_note": "PR API was unavailable. Git head/merge refs and generated diff/patch are preserved; no comments or reviews were invented.",
@@ -78,6 +106,6 @@
     "head": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
     "merge": "4ad10798a2ae20188815e879eceb85ce4dadb911"
   },
-  "repair_generated_at": "2027-01-01T16:19:09.836903+00:00",
-  "repair_api_status": 403
+  "repair_generated_at": "2027-01-01T16:52:48.466270+00:00",
+  "repair_api_status": 404
 }

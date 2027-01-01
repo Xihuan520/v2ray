@@ -1,27 +1,27 @@
 {
   "status": "complete",
-  "generated_at": "2027-01-01T16:19:10.845342+00:00",
+  "generated_at": "2027-01-01T16:52:49.754716+00:00",
   "upstream": "free18/v2ray",
   "target": "Xihuan520/v2ray",
   "run_dir": "/home/user/v2ray-mirror-20270102-000727",
   "prs": [
     {
       "number": 3,
-      "api_status": 403,
-      "source": "saved-pr-api-metadata",
+      "api_status": 0,
+      "source": "github-web-diff-restored-from-first-download",
       "base_sha": "c46c2365c27e8b2b7ddbd5d7ff7b6602e44065da",
       "head_sha": "1e1c1481035f725a799579cfcce1adaf76e8af03",
       "merge_sha": null,
-      "patch_size": 5066,
-      "diff_size": 3799,
-      "patch_sha256": "ef8781d3670f9264b23e82d88560f69e0f330bca5141a6a3f79dc6f224d39651",
-      "diff_sha256": "cf1c779f9a8f6f6f7d8c7be59b3d8c4cc691adaba9609cee85ac7bb3c3ba0acd",
+      "patch_size": 5036,
+      "diff_size": 3805,
+      "patch_sha256": "c09e312be393f8c3bd36c85f7ee981217e204a437529fc764d6f081b775c6ae1",
+      "diff_sha256": "238a54504943fc586e3defb253ff2a9b9d41d6202c5e9f287a7ec60b52d13c6c",
       "error": null,
       "api_error": null
     },
     {
       "number": 12,
-      "api_status": 403,
+      "api_status": 404,
       "source": "github-merge-ref-first-parent",
       "base_sha": "31ade271a1c6d5064a00409987e7be26a69fd8f0",
       "head_sha": "057801e02556ce8cf14b9508db49cc815d7d2e22",
@@ -35,7 +35,7 @@
     },
     {
       "number": 13,
-      "api_status": 403,
+      "api_status": 404,
       "source": "github-merge-ref-first-parent",
       "base_sha": "9a2c967eb69dd9331796686d825d3d524bdfdfd9",
       "head_sha": "d57e1c51fe180d89fb9a650e4ac23dfa129f4f6d",
@@ -49,25 +49,30 @@
     },
     {
       "number": 16,
-      "api_status": 403,
-      "source": "saved-pr-api-metadata",
+      "api_status": 0,
+      "source": "github-web-diff-restored-from-first-download",
       "base_sha": "e7802dd2bb1a3945c0196771af43dc428706cf61",
       "head_sha": "a90a4a0fac1297c56a025fd63767e779f9f74798",
       "merge_sha": null,
-      "patch_size": 291248,
-      "diff_size": 290856,
-      "patch_sha256": "981acbf1d0647b6bfcb21b9fff9be03f51e342928718571333662eccc9c41440",
-      "diff_sha256": "eba980a20d373d3339e70c7d68812aab1c94b4d6e2223a9fdb6db8c9d4339e18",
+      "patch_size": 291238,
+      "diff_size": 290858,
+      "patch_sha256": "7518076464e83bc5f6d56f8bb5c7c3ae6e92920e8ec36946e49b2cf425c12842",
+      "diff_sha256": "423fce5d5eec154a631e8be16a78505597ebf6c599651363287385121b4b0d41",
       "error": null,
       "api_error": null
     }
   ],
   "unresolved": [],
-  "discussions": {},
+  "discussions": {
+    "discussions": 11,
+    "discussion_comment_files": 11,
+    "commit_comments": 2,
+    "note": "All visible top-level discussion comments and replies were paginated."
+  },
   "attachments": {
-    "total": 32,
-    "downloaded": 32,
-    "failed": 0
+    "total": 36,
+    "downloaded": 34,
+    "failed": 2
   },
   "initial_verification": {
     "status": "completed_with_warnings",

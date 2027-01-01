@@ -1,0 +1,238 @@
+{
+  "owner": "free18",
+  "repo": "v2ray",
+  "total_count": 11,
+  "discussions": [
+    {
+      "id": "D_kwDOGqrdZ84AojBu",
+      "number": 17,
+      "title": "机场优惠券无效了",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2026-08-17T02:56:30Z",
+      "updatedAt": "2026-08-17T02:56:30Z",
+      "url": "https://github.com/free18/v2ray/discussions/17",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "Evan-CP",
+        "url": "https://github.com/Evan-CP"
+      },
+      "body": "飞鸟云",
+      "bodyHTML": "<p dir=\"auto\">飞鸟云</p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84Am7Np",
+      "number": 15,
+      "title": "要是有香港、新加坡或者日本的节点就好了",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2026-06-05T12:54:46Z",
+      "updatedAt": "2026-06-05T12:54:46Z",
+      "url": "https://github.com/free18/v2ray/discussions/15",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "dige210",
+        "url": "https://github.com/dige210"
+      },
+      "body": "要是有香港、新加坡或者日本的节点就好了",
+      "bodyHTML": "<p dir=\"auto\">要是有香港、新加坡或者日本的节点就好了</p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84AlqWI",
+      "number": 14,
+      "title": "幸好有你",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2026-04-13T09:16:03Z",
+      "updatedAt": "2026-04-13T09:16:03Z",
+      "url": "https://github.com/free18/v2ray/discussions/14",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "dige210",
+        "url": "https://github.com/dige210"
+      },
+      "body": "大部分都用不了，只有你这个能用",
+      "bodyHTML": "<p dir=\"auto\">大部分都用不了，只有你这个能用</p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84AjQkf",
+      "number": 11,
+      "title": "DioException [connection error]: The connection errored: 连接被拒绝 This indicates an error which most likely cannot be solved by the library. Error: SocketException: 连接被拒绝 (OS Error: 连接被拒绝, errno = 111), address = localhost, port = 44366",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2025-12-13T01:43:21Z",
+      "updatedAt": "2025-12-13T01:43:21Z",
+      "url": "https://github.com/free18/v2ray/discussions/11",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "sandwich0315",
+        "url": "https://github.com/sandwich0315"
+      },
+      "body": "DioException [connection error]: The connection errored: 连接被拒绝 This indicates an error which most likely cannot be solved by the library.\r\nError: SocketException: 连接被拒绝 (OS Error: 连接被拒绝, errno = 111), address = localhost, port = 44366",
+      "bodyHTML": "<p dir=\"auto\">DioException [connection error]: The connection errored: 连接被拒绝 This indicates an error which most likely cannot be solved by the library.<br>\nError: SocketException: 连接被拒绝 (OS Error: 连接被拒绝, errno = 111), address = localhost, port = 44366</p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84Ailh-",
+      "number": 10,
+      "title": "飞鸟云站点打不开了，打开的站点不对",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2025-10-24T12:34:31Z",
+      "updatedAt": "2025-10-24T12:34:32Z",
+      "url": "https://github.com/free18/v2ray/discussions/10",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "OxYGC",
+        "url": "https://github.com/OxYGC"
+      },
+      "body": "<img width=\"1784\" height=\"699\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3163dc73-6fb5-4907-9db9-cdef56dde208\" />\r\n",
+      "bodyHTML": "<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/26112510/505269765-3163dc73-6fb5-4907-9db9-cdef56dde208.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg4MjAwMjQsIm5iZiI6MTc5ODgxOTcyNCwicGF0aCI6Ii8yNjExMjUxMC81MDUyNjk3NjUtMzE2M2RjNzMtNmZiNS00OTA3LTlkYjktY2RlZjU2ZGRlMjA4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNzAxMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjcwMTAxVDE2MDg0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIyNDg3NTYzZmYzYjAxZDNkMWJjYWEzMGM3NmVmYjQ1ZmJhOTY5YjdkNjU2ZWI5MjU2MDIyMTViYzAyNjhmZjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.XflEsOEMO6-XwBZnzex3R9mBBwmxZXFFhl9CWjfX9ME\"><img width=\"1784\" height=\"699\" alt=\"image\" src=\"https://private-user-images.githubusercontent.com/26112510/505269765-3163dc73-6fb5-4907-9db9-cdef56dde208.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg4MjAwMjQsIm5iZiI6MTc5ODgxOTcyNCwicGF0aCI6Ii8yNjExMjUxMC81MDUyNjk3NjUtMzE2M2RjNzMtNmZiNS00OTA3LTlkYjktY2RlZjU2ZGRlMjA4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNzAxMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjcwMTAxVDE2MDg0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIyNDg3NTYzZmYzYjAxZDNkMWJjYWEzMGM3NmVmYjQ1ZmJhOTY5YjdkNjU2ZWI5MjU2MDIyMTViYzAyNjhmZjUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.XflEsOEMO6-XwBZnzex3R9mBBwmxZXFFhl9CWjfX9ME\" style=\"max-width: 100%; height: auto; max-height: 699px;; aspect-ratio: 1784 / 699; background-color: var(--bgColor-muted); border-radius: 6px\" class=\"js-gh-image-fallback\"></a>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84AfgEi",
+      "number": 9,
+      "title": "域名访问不了，不能在线订阅",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2025-04-29T02:20:02Z",
+      "updatedAt": "2025-07-09T06:29:08Z",
+      "url": "https://github.com/free18/v2ray/discussions/9",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFy",
+        "name": "Q&A",
+        "description": "Ask the community for help"
+      },
+      "author": {
+        "login": "xiaoweizano",
+        "url": "https://github.com/xiaoweizano"
+      },
+      "body": "\r\nhttps://ghfast.top 这个域名访问不了，直接更改地址连接不上：https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
+      "bodyHTML": "<p dir=\"auto\"><a href=\"https://ghfast.top\" rel=\"nofollow\">https://ghfast.top</a> 这个域名访问不了，直接更改地址连接不上：<a href=\"https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml\" rel=\"nofollow\">https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml</a></p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84AbpJC",
+      "number": 7,
+      "title": "能不能不要每天都改文件名？每天都要打开github看文件名",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2024-09-28T06:40:42Z",
+      "updatedAt": "2024-09-28T06:40:43Z",
+      "url": "https://github.com/free18/v2ray/discussions/7",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "pooneyy",
+        "url": "https://github.com/pooneyy"
+      },
+      "body": "![image](https://github.com/user-attachments/assets/bf07676f-58e8-4383-897c-85c6f9e14873)\r\n",
+      "bodyHTML": "<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://private-user-images.githubusercontent.com/85266337/371737132-bf07676f-58e8-4383-897c-85c6f9e14873.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg4MjAwMjQsIm5iZiI6MTc5ODgxOTcyNCwicGF0aCI6Ii84NTI2NjMzNy8zNzE3MzcxMzItYmYwNzY3NmYtNThlOC00MzgzLTg5N2MtODVjNmY5ZTE0ODczLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNzAxMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjcwMTAxVDE2MDg0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWI2MGUyZTU4NjU5Y2Y1MTJmZWMwYjA0ZDQ0ZGIxOWZiOGMyN2M4YmMzMzE4ODZiMjYyYzdiMjAzNzNhODA5NmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.WZkaUZmmSQR5iUWJYuLIJM6hZ1HV_0-P5CSBUMCajOo\"><img src=\"https://private-user-images.githubusercontent.com/85266337/371737132-bf07676f-58e8-4383-897c-85c6f9e14873.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg4MjAwMjQsIm5iZiI6MTc5ODgxOTcyNCwicGF0aCI6Ii84NTI2NjMzNy8zNzE3MzcxMzItYmYwNzY3NmYtNThlOC00MzgzLTg5N2MtODVjNmY5ZTE0ODczLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNzAxMDElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjcwMTAxVDE2MDg0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWI2MGUyZTU4NjU5Y2Y1MTJmZWMwYjA0ZDQ0ZGIxOWZiOGMyN2M4YmMzMzE4ODZiMjYyYzdiMjAzNzNhODA5NmQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.WZkaUZmmSQR5iUWJYuLIJM6hZ1HV_0-P5CSBUMCajOo\" alt=\"image\" style=\"max-width: 100%;\"></a></p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84AOfFy",
+      "number": 2,
+      "title": "节点有什么问题，要告诉我哦",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2022-01-13T08:25:24Z",
+      "updatedAt": "2023-07-10T10:39:19Z",
+      "url": "https://github.com/free18/v2ray/discussions/2",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "free18",
+        "url": "https://github.com/free18"
+      },
+      "body": "有任何问题，可以留言告诉我，谢谢大家支持",
+      "bodyHTML": "<p dir=\"auto\">有任何问题，可以留言告诉我，谢谢大家支持</p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84ATjzO",
+      "number": 6,
+      "title": "Macbook怎么下载",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2023-04-25T03:07:53Z",
+      "updatedAt": "2023-05-09T14:46:17Z",
+      "url": "https://github.com/free18/v2ray/discussions/6",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFy",
+        "name": "Q&A",
+        "description": "Ask the community for help"
+      },
+      "author": {
+        "login": "zty2486",
+        "url": "https://github.com/zty2486"
+      },
+      "body": "没有MacBook下载入口吗？？？？？？",
+      "bodyHTML": "<p dir=\"auto\">没有MacBook下载入口吗？？？？？？</p>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84ATdT2",
+      "number": 5,
+      "title": "girls",
+      "closed": true,
+      "locked": false,
+      "createdAt": "2023-04-18T08:38:51Z",
+      "updatedAt": "2023-04-18T08:40:51Z",
+      "url": "https://github.com/free18/v2ray/discussions/5",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqFx",
+        "name": "General",
+        "description": "Chat about anything and everything here"
+      },
+      "author": {
+        "login": "clidhoose",
+        "url": "https://github.com/clidhoose"
+      },
+      "body": "- [ ] ~~~~",
+      "bodyHTML": "<ul class=\"contains-task-list\">\n<li class=\"task-list-item\"><input type=\"checkbox\" id=\"\" disabled=\"\" class=\"task-list-item-checkbox\" aria-label=\"Incomplete task\"> ~~~~</li>\n</ul>"
+    },
+    {
+      "id": "D_kwDOGqrdZ84APZUo",
+      "number": 4,
+      "title": "没有一个能用的",
+      "closed": false,
+      "locked": false,
+      "createdAt": "2022-04-26T17:50:51Z",
+      "updatedAt": "2022-07-26T14:04:40Z",
+      "url": "https://github.com/free18/v2ray/discussions/4",
+      "category": {
+        "id": "DIC_kwDOGqrdZ84CAqF0",
+        "name": "Show and tell",
+        "description": "Show off something you've made"
+      },
+      "author": {
+        "login": "TgDaosheng",
+        "url": "https://github.com/TgDaosheng"
+      },
+      "body": "",
+      "bodyHTML": ""
+    }
+  ]
+}

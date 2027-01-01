@@ -1,0 +1,102 @@
+{
+  "discussion": {
+    "id": "D_kwDOGqrdZ84AfgEi",
+    "number": 9,
+    "title": "域名访问不了，不能在线订阅",
+    "closed": false,
+    "locked": false,
+    "createdAt": "2025-04-29T02:20:02Z",
+    "updatedAt": "2025-07-09T06:29:08Z",
+    "url": "https://github.com/free18/v2ray/discussions/9",
+    "category": {
+      "id": "DIC_kwDOGqrdZ84CAqFy",
+      "name": "Q&A",
+      "description": "Ask the community for help"
+    },
+    "author": {
+      "login": "xiaoweizano",
+      "url": "https://github.com/xiaoweizano"
+    },
+    "body": "\r\nhttps://ghfast.top 这个域名访问不了，直接更改地址连接不上：https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml",
+    "bodyHTML": "<p dir=\"auto\"><a href=\"https://ghfast.top\" rel=\"nofollow\">https://ghfast.top</a> 这个域名访问不了，直接更改地址连接不上：<a href=\"https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml\" rel=\"nofollow\">https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml</a></p>"
+  },
+  "comments": [
+    {
+      "__typename": "DiscussionComment",
+      "id": "DC_kwDOGqrdZ84AyuRe",
+      "databaseId": 13296734,
+      "author": {
+        "login": "free18",
+        "url": "https://github.com/free18"
+      },
+      "body": "https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt\r\n用这个，不能用进TG群：https://t.me/vvkj11",
+      "bodyHTML": "<p dir=\"auto\"><a href=\"https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt\" rel=\"nofollow\">https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt</a><br>\n用这个，不能用进TG群：<a href=\"https://t.me/vvkj11\" rel=\"nofollow\">https://t.me/vvkj11</a></p>",
+      "createdAt": "2025-05-28T12:25:29Z",
+      "updatedAt": "2025-05-28T12:25:30Z",
+      "url": "https://github.com/free18/v2ray/discussions/9#discussioncomment-13296734"
+    },
+    {
+      "__typename": "DiscussionComment",
+      "id": "DC_kwDOGqrdZ84AyuRl",
+      "databaseId": 13296741,
+      "author": {
+        "login": "xiaoweizano",
+        "url": "https://github.com/xiaoweizano"
+      },
+      "body": "这是来自QQ邮箱的假期自动回复邮件。你好，我最近正在休假中，无法亲自回复你的邮件。我将在假期结束后，尽快给你回复。",
+      "bodyHTML": "<div class=\"email-fragment\">这是来自QQ邮箱的假期自动回复邮件。你好，我最近正在休假中，无法亲自回复你的邮件。我将在假期结束后，尽快给你回复。</div>",
+      "createdAt": "2025-05-28T12:26:02Z",
+      "updatedAt": "2025-05-28T12:26:02Z",
+      "url": "https://github.com/free18/v2ray/discussions/9#discussioncomment-13296741"
+    },
+    {
+      "__typename": "DiscussionComment",
+      "id": "DC_kwDOGqrdZ84AyuYI",
+      "databaseId": 13297160,
+      "author": {
+        "login": "EVILYYOO",
+        "url": "https://github.com/EVILYYOO"
+      },
+      "body": "好的，谢谢2025年5月28日 20:26，xiaoweizano ***@***.***>写道：\r\n这是来自QQ邮箱的假期自动回复邮件。你好，我最近正在休假中，无法亲自回复你的邮件。我将在假期结束后，尽快给你回复。\r\n\r\n—Reply to this email directly, view it on GitHub, or unsubscribe.You are receiving this because you are subscribed to this thread.Message ID: ***@***.***>",
+      "bodyHTML": "<div class=\"email-fragment\">好的，谢谢2025年5月28日 20:26，xiaoweizano ***@***.***&gt;写道：\n这是来自QQ邮箱的假期自动回复邮件。你好，我最近正在休假中，无法亲自回复你的邮件。我将在假期结束后，尽快给你回复。\n\n—Reply to this email directly, view it on GitHub, or unsubscribe.You are receiving this because you are subscribed to this thread.Message ID: ***@***.***&gt;</div>",
+      "createdAt": "2025-05-28T12:58:56Z",
+      "updatedAt": "2025-05-28T12:58:57Z",
+      "url": "https://github.com/free18/v2ray/discussions/9#discussioncomment-13297160"
+    },
+    {
+      "__typename": "DiscussionComment",
+      "id": "DC_kwDOGqrdZ84A0R7t",
+      "databaseId": 13704941,
+      "author": {
+        "login": "chendong-xie",
+        "url": "https://github.com/chendong-xie"
+      },
+      "body": "推荐https://www.zpcloud01.site/auth/register?code=bM4Y",
+      "bodyHTML": "<p dir=\"auto\">推荐<a href=\"https://www.zpcloud01.site/auth/register?code=bM4Y\" rel=\"nofollow\">https://www.zpcloud01.site/auth/register?code=bM4Y</a></p>",
+      "createdAt": "2025-07-09T06:28:36Z",
+      "updatedAt": "2025-07-09T06:28:36Z",
+      "url": "https://github.com/free18/v2ray/discussions/9#discussioncomment-13704941"
+    },
+    {
+      "__typename": "DiscussionComment",
+      "id": "DC_kwDOGqrdZ84A0R70",
+      "databaseId": 13704948,
+      "author": {
+        "login": "xiaoweizano",
+        "url": "https://github.com/xiaoweizano"
+      },
+      "body": "这是来自QQ邮箱的假期自动回复邮件。你好，我最近正在休假中，无法亲自回复你的邮件。我将在假期结束后，尽快给你回复。",
+      "bodyHTML": "<div class=\"email-fragment\">这是来自QQ邮箱的假期自动回复邮件。你好，我最近正在休假中，无法亲自回复你的邮件。我将在假期结束后，尽快给你回复。</div>",
+      "createdAt": "2025-07-09T06:29:08Z",
+      "updatedAt": "2025-07-09T06:29:09Z",
+      "url": "https://github.com/free18/v2ray/discussions/9#discussioncomment-13704948"
+    }
+  ],
+  "replies_by_comment_id": {
+    "DC_kwDOGqrdZ84AyuRe": [],
+    "DC_kwDOGqrdZ84AyuRl": [],
+    "DC_kwDOGqrdZ84AyuYI": [],
+    "DC_kwDOGqrdZ84A0R7t": [],
+    "DC_kwDOGqrdZ84A0R70": []
+  }
+}

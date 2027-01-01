@@ -1,0 +1,25 @@
+{
+  "discussion": {
+    "id": "D_kwDOGqrdZ84AlqWI",
+    "number": 14,
+    "title": "幸好有你",
+    "closed": false,
+    "locked": false,
+    "createdAt": "2026-04-13T09:16:03Z",
+    "updatedAt": "2026-04-13T09:16:03Z",
+    "url": "https://github.com/free18/v2ray/discussions/14",
+    "category": {
+      "id": "DIC_kwDOGqrdZ84CAqFx",
+      "name": "General",
+      "description": "Chat about anything and everything here"
+    },
+    "author": {
+      "login": "dige210",
+      "url": "https://github.com/dige210"
+    },
+    "body": "大部分都用不了，只有你这个能用",
+    "bodyHTML": "<p dir=\"auto\">大部分都用不了，只有你这个能用</p>"
+  },
+  "comments": [],
+  "replies_by_comment_id": {}
+}
