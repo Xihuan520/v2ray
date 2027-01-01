@@ -24,3 +24,7 @@
 | 16 | 0 | github-web-diff-restored-from-first-download | `7518076464e83bc5` | `423fce5d5eec154a` |
 
 所有可从 Git 引用恢复的 PR 补丁均已生成。
+
+## 后续附件分类勘误
+
+初次统计中的 2 个“失败”是带时效 JWT 签名的私有图片直链，访问时已过期并返回 404；同一图片的永久 `github.com/user-attachments/assets/...` 链接已成功下载。实际归档图片为 **2 个**，均保留无扩展名原始文件和内容识别后的 `.png` 副本。详见 `MIRROR-ATTACHMENT-ADDENDUM.md`。

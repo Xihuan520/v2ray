@@ -102,5 +102,6 @@
     "PR #12/#13 were absent from the current PR API, but their head/merge Git refs and generated patches were preserved.",
     "If the live PR API is rate-limited, exact base/head commits and comments from the first complete metadata fetch are used as fallback.",
     "The empty Wiki clone has no commits and is recorded as unavailable."
-  ]
+  ],
+  "target_sha": "79f7d5b5a4ad4de8d8ad5cfc399b167f4a3d31bf"
 }
