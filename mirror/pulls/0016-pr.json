@@ -750,13 +750,46 @@
     }
   ],
   "raw_patch": {
-    "status": "cached",
-    "size": 291238,
-    "sha256": "7518076464e83bc5f6d56f8bb5c7c3ae6e92920e8ec36946e49b2cf425c12842"
+    "ok": false,
+    "status": "generation_failed",
+    "source": null,
+    "kind": "patch",
+    "url": "https://github.com/free18/v2ray/pull/16.patch",
+    "local_path": "pulls/0016-pr.patch",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base_sha": null,
+    "head_sha": "a90a4a0fac1297c56a025fd63767e779f9f74798",
+    "generated_at": "2027-01-01T16:17:41.032398+00:00",
+    "error": "missing base/head commit",
+    "prior_attempt": {
+      "status": "cached",
+      "size": 291238,
+      "sha256": "7518076464e83bc5f6d56f8bb5c7c3ae6e92920e8ec36946e49b2cf425c12842"
+    }
   },
   "raw_diff": {
-    "status": "cached",
-    "size": 290858,
-    "sha256": "423fce5d5eec154a631e8be16a78505597ebf6c599651363287385121b4b0d41"
+    "ok": false,
+    "status": "generation_failed",
+    "source": null,
+    "kind": "diff",
+    "url": "https://github.com/free18/v2ray/pull/16.diff",
+    "local_path": "pulls/0016-pr.diff",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "base_sha": null,
+    "head_sha": "a90a4a0fac1297c56a025fd63767e779f9f74798",
+    "generated_at": "2027-01-01T16:17:41.032398+00:00",
+    "error": "missing base/head commit",
+    "prior_attempt": {
+      "status": "cached",
+      "size": 290858,
+      "sha256": "423fce5d5eec154a631e8be16a78505597ebf6c599651363287385121b4b0d41"
+    }
+  },
+  "repair_generated_at": "2027-01-01T16:17:41.032398+00:00",
+  "repair_api_status": 403,
+  "git_refs": {
+    "head": "a90a4a0fac1297c56a025fd63767e779f9f74798"
   }
 }

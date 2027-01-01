@@ -1,0 +1,20 @@
+From 057801e02556ce8cf14b9508db49cc815d7d2e22 Mon Sep 17 00:00:00 2001
+From: vless-reality <249027065+vless-reality@users.noreply.github.com>
+Date: Wed, 21 Jan 2026 22:03:53 +0800
+Subject: [PATCH] Create testa.json
+
+---
+ testa.json | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 testa.json
+
+diff --git a/testa.json b/testa.json
+new file mode 100644
+index 0000000..7898192
+--- /dev/null
++++ b/testa.json
+@@ -0,0 +1 @@
++a
+-- 
+2.34.1
+

@@ -15,3 +15,17 @@
 - `pr-3-diff`: download failed
 - `pr-16-patch`: download failed
 - `pr-16-diff`: download failed
+
+## 补丁修复追加记录
+
+- 生成时间：2027-01-01 16:17:41 UTC
+- PR 引用：4 个；补丁和 diff 均从 Git 提交/合并引用重新生成。
+- 讨论：0 个；提交评论：0 条。
+- 可识别附件：32 个，失败 0 个。
+
+| PR | API | Base | Head/Merge | Patch bytes | Diff bytes |
+|---:|---:|---|---|---:|---:|
+| 3 | 0 | `缺失` | `1e1c1481035f` | 0 | 0 |
+| 12 | 404 | `31ade271a1c6` | `057801e02556` | 443 | 584753 |
+| 13 | 404 | `9a2c967eb69d` | `d57e1c51fe18` | 8038 | 700972 |
+| 16 | 403 | `缺失` | `a90a4a0fac12` | 0 | 0 |

@@ -1,0 +1,53 @@
+{
+  "number": 12,
+  "is_pr": true,
+  "issue": {
+    "number": 12,
+    "state": "unavailable_or_deleted",
+    "api_status": 404,
+    "api_error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/pulls/pulls#get-a-pull-request\",\"status\":\"404\"}",
+    "title": null,
+    "base": null,
+    "head": null
+  },
+  "comments": [],
+  "timeline": [],
+  "pull": null,
+  "reviews": [],
+  "review_comments": [],
+  "files": [],
+  "commits": [],
+  "raw_patch": {
+    "ok": true,
+    "status": "generated_from_git",
+    "source": "github-merge-ref-first-parent",
+    "kind": "patch",
+    "url": "https://github.com/free18/v2ray/pull/12.patch",
+    "local_path": "pulls/0012-pr.patch",
+    "size": 443,
+    "sha256": "bf4a385af8e724bf85b0309f1edd4aefb114e02b4082fbf6bf8fd8299efa0199",
+    "base_sha": "31ade271a1c6d5064a00409987e7be26a69fd8f0",
+    "head_sha": "057801e02556ce8cf14b9508db49cc815d7d2e22",
+    "generated_at": "2027-01-01T16:17:38.823396+00:00",
+    "error": null
+  },
+  "raw_diff": {
+    "ok": true,
+    "status": "generated_from_git",
+    "source": "github-merge-ref-first-parent",
+    "kind": "diff",
+    "url": "https://github.com/free18/v2ray/pull/12.diff",
+    "local_path": "pulls/0012-pr.diff",
+    "size": 584753,
+    "sha256": "e1f5aefb031c037be84c5822c23f0b4d6e3418951b39d02ff3c42c3a317f6f97",
+    "base_sha": "31ade271a1c6d5064a00409987e7be26a69fd8f0",
+    "head_sha": "057801e02556ce8cf14b9508db49cc815d7d2e22",
+    "generated_at": "2027-01-01T16:17:38.823396+00:00",
+    "error": null
+  },
+  "repair_note": "PR API was unavailable. Git head/merge refs and generated diff/patch are preserved; no comments or reviews were invented.",
+  "git_refs": {
+    "head": "057801e02556ce8cf14b9508db49cc815d7d2e22",
+    "merge": "d32791ebb6b6f72da85f45134e2b763029c3ed55"
+  }
+}
